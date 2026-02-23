@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Volume: The Solid Foundation Guide</title>
+    <style>
+        :root {
+            --primary: #8b5cf6; /* Purple */
+            --theory: #fffbeb;
+            --theory-accent: #f59e0b;
+            --math-bg: #1e293b;
+            --math-text: #a78bfa;
+            --bg: #f5f3ff;
+            --success: #10b981;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: #fff; }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        /* MATH GRID */
+        .math-grid {
+            font-family: 'Courier New', Courier, monospace;
+            background: var(--math-bg);
+            color: var(--math-text);
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 1.5em;
+            line-height: 1.2;
+            letter-spacing: 3px;
+            display: inline-block;
+            margin: 10px 0;
+            text-align: left;
+        }
+
+        .example-card { background: #f5f3ff; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .problem-card { background: #f0fdf4; border-left: 5px solid var(--success); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .input-box { border: none; border-bottom: 2px solid var(--primary); width: 80px; text-align: center; font-size: 1em; background: transparent; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #1e293b; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        .visual-box { text-align: center; margin: 20px 0; background: #f8fafc; padding: 20px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📦 The Master Packer</h1>
+    <div class="mission-badge"><span class="badge">Level: Volume & Logistics Foundation</span></div>
+
+    <!-- PHASE 1: THEORY -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Filling the Cube</h2>
+        <p>Imagine you have a giant jar. If you fill it with water, that's volume. But in Math, we use <strong>Unit Cubes</strong> (like tiny dice) to measure how much space is inside a box. </p>
+        <p>Volume is just counting how many of these tiny 1x1x1 cubes can fit inside!
+           <ul>
+               <li><strong>Area:</strong> Only covers the floor (Length × Width).</li>
+               <li><strong>Volume:</strong> Covers the floor AND stacks up to the ceiling (Area × Height).</li>
+           </ul>
+        </p>
+        <div class="visual-box">
+            <svg width="200" height="150" viewBox="0 0 200 150">
+                <!-- Base -->
+                <path d="M 50 100 L 120 100 L 150 70 L 80 70 Z" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="2"/>
+                <!-- Front -->
+                <rect x="50" y="60" width="70" height="40" fill="#c4b5fd" stroke="#8b5cf6" stroke-width="2"/>
+                <!-- Top -->
+                <path d="M 50 60 L 120 60 L 150 30 L 80 30 Z" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+                <!-- Side -->
+                <path d="M 120 100 L 150 70 L 150 30 L 120 60 Z" fill="#a78bfa" stroke="#8b5cf6" stroke-width="2"/>
+            </svg>
+            <p><em>Discovery: If you know the "Floor Area," you just multiply by the "Height" to find the total space!</em></p>
+        </div>
+    </div>
+
+    <!-- SUB-TOPIC 1: RECTANGULAR PRISMS (The Box) -->
+    <div class="section">
+        <div class="sub-topic-header">1. Standard Cargo Boxes</div>
+        <p><strong>Theory:</strong> A rectangular prism is just a box where every side is a rectangle. Use the formula: <strong>V = L × W × H</strong>.</p>
+        
+        <h3>📖 5 Examples: Everyday Boxes</h3>
+        <div class="example-card">1. <strong>Shoebox:</strong> 12" long, 6" wide, 4" high. 12 x 6 = 72 (Floor). 72 x 4 = 288 cubic inches.</div>
+        <div class="example-card">2. <strong>Cereal Box:</strong> 8" long, 2" wide, 12" high. 8 x 2 = 16. 16 x 12 = 192 cubic inches.</div>
+        <div class="example-card">3. <strong>Lunchbox:</strong> 10cm x 10cm x 5cm. 10 x 10 = 100. 100 x 5 = 500 cm³.</div>
+        <div class="example-card">4. <strong>Suitcase:</strong> 20" x 15" x 10". 20 x 15 = 300. 300 x 10 = 3,000 cubic inches.</div>
+        <div class="example-card">5. <strong>Thin Gift Box:</strong> 5" x 5" x 1". 5 x 5 = 25. 25 x 1 = 25 cubic inches.</div>
+
+        <h3>✏️ 5 Problems: Cargo Inspector</h3>
+        <div class="problem-card">1. L=5, W=2, H=3. What is the Volume? <input type="text" class="input-box"> cubic units.</div>
+        <div class="problem-card">2. A toy box is 4ft long, 3ft wide, and 2ft high. Volume? <input type="text" class="input-box"> ft³.</div>
+        <div class="problem-card">3. A book is 10in long, 8in wide, and 1in thick. Volume? <input type="text" class="input-box"> in³.</div>
+        <div class="problem-card">4. L=6, W=6, H=10. Volume? <input type="text" class="input-box"></div>
+        <div class="problem-card">5. Challenge: If Volume is 24 and L=4, W=2, what is the Height? <input type="text" class="input-box"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: CUBES (The Perfect Square) -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: #ef4444;">2. The Perfect Cube</div>
+        <p><strong>Theory:</strong> A cube is a special box where the <strong>Length, Width, and Height are exactly the same!</strong> You only need to know one number.</p>
+        
+        <h3>📖 5 Examples: Cube Counting</h3>
+        <div class="example-card">1. <strong>Dice:</strong> Each side is 1cm. 1 x 1 x 1 = 1 cm³.</div>
+        <div class="example-card">2. <strong>Rubik's Cube:</strong> 3 units per side. 3 x 3 x 3 = 27 cubic units.</div>
+        <div class="example-card">3. <strong>Storage Bin:</strong> 2ft per side. 2 x 2 x 2 = 8 ft³.</div>
+        <div class="example-card">4. <strong>Sugar Cube:</strong> 5mm per side. 5 x 5 x 5 = 125 mm³.</div>
+        <div class="example-card">5. <strong>Giant Crate:</strong> 10m per side. 10 x 10 x 10 = 1,000 m³.</div>
+
+        <h3>✏️ 5 Problems: Cube Quest</h3>
+        <div class="problem-card">1. A cube has a side of 4cm. Volume? <input type="text" class="input-box"> cm³.</div>
+        <div class="problem-card">2. A cube has a side of 6in. Volume? <input type="text" class="input-box"> in³.</div>
+        <div class="problem-card">3. A cube has a side of 5m. Volume? <input type="text" class="input-box"></div>
+        <div class="problem-card">4. If a side is 0.5, what is the Volume? (0.5 x 0.5 x 0.5) <input type="text" class="input-box"></div>
+        <div class="problem-card">5. Logic: How many 1x1x1 cubes fit in a 3x3x3 cube? <input type="text" class="input-box"></div>
+    </div>
+
+    <!-- SUB-TOPIC 3: ADDITIVE VOLUME (Composite Shapes) -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: var(--success);">3. Shape Smash (Combined Volume)</div>
+        <p><strong>Theory:</strong> What if a shape is made of TWO boxes? Simple! Find the volume of Box A, find the volume of Box B, and <strong>Add them together!</strong></p>
+
+        <h3>📖 5 Examples: Double Trouble</h3>
+        <div class="example-card">1. <strong>L-Shaped Desk:</strong> Part A (10x2x2=40) + Part B (5x2x2=20). Total = 60.</div>
+        <div class="example-card">2. <strong>Stairs:</strong> Step 1 (4x2x1=8) + Step 2 (4x2x2=16). Total = 24.</div>
+        <div class="example-card">3. <strong>Building with Tower:</strong> Base (10x10x5=500) + Tower (2x2x10=40). Total = 540.</div>
+        <div class="example-card">4. <strong>Pool with shallow end:</strong> Deep (10x10x10=1000) + Shallow (10x10x5=500). Total = 1500.</div>
+        <div class="example-card">5. <strong>T-Shape:</strong> Top (8x2x2=32) + Bottom (2x2x4=16). Total = 48.</div>
+
+        <h3>✏️ 5 Problems: The Builder's Challenge</h3>
+        <div class="problem-card">1. Shape has two boxes. Box A is 2x2x2. Box B is 3x3x3. Total? <input type="text" class="input-box"></div>
+        <div class="problem-card">2. Box A: 10x5x2. Box B: 5x5x2. Total Volume? <input type="text" class="input-box"></div>
+        <div class="problem-card">3. A twin-bed frame: Box 1 (7x3x1=21) + Box 2 (1x3x2=6). Total? <input type="text" class="input-box"></div>
+        <div class="problem-card">4. Box A: 4x4x4. Box B: 2x2x10. Total? <input type="text" class="input-box"></div>
+        <div class="problem-card">5. Challenge: Box A is 100 cubic units. Box B is 5x2x3. Total? <input type="text" class="input-box"></div>
+    </div>
+
+    <!-- PHASE 4: THE GRAND MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fdf2f8;">
+        <h2 style="color: var(--primary); text-align: center;">🚀 Mission: SpaceX Cargo Master</h2>
+        <p>You are loading a supply shuttle. You have two cargo holds:</p>
+        <ol>
+            <li><strong>Hold A (The Cube):</strong> 5 meters on all sides.</li>
+            <li><strong>Hold B (The Prism):</strong> 10 meters long, 4 meters wide, and 3 meters high.</li>
+        </ol>
+        <p><strong>Your Final Challenge:</strong>
+           1. Calculate the Volume for Hold A and Hold B.
+           2. What is the <strong>Total Combined Volume</strong> of the entire shuttle?
+           3. If each food crate is <strong>5 cubic meters</strong>, how many food crates can you fit in the whole shuttle?
+        </p>
+        <textarea style="width: 100%; height: 180px; font-family: 'Courier New', monospace; padding: 15px; border-radius: 15px; border: 2px solid var(--primary);" placeholder="Show your Aligned Calculations here...&#10;Hold A: 5 x 5 x 5 = ...&#10;Hold B: 10 x 4 x 3 = ..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer;" onclick="alert('Cargo Calculations Confirmed! Liftoff in T-minus 10 seconds!')">I AM READY FOR LIFTOFF 🚀</button>
+    </div>
+</div>
+
+</body>
+</html>

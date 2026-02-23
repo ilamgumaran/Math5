@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Discovery Lab: The Secret Life of Plants</title>
+    <style>
+        :root {
+            --primary: #059669; /* Jungle Green */
+            --sunlight: #f59e0b; /* Golden Yellow */
+            --water: #3b82f6; /* Blue */
+            --theory: #fffbeb;
+            --theory-accent: #d97706;
+            --bg: #f0fdf4;
+            --lab-card: #ffffff;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: var(--lab-card); }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .observation-card { background: #f0fdf4; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .inquiry-card { background: #eff6ff; border-left: 5px solid var(--water); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .power-up { background: #fef3c7; border: 1px solid #f59e0b; padding: 10px; border-radius: 10px; font-weight: bold; margin: 10px 0; color: #92400e; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #1e293b; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        .visual-aid { text-align: center; margin: 20px 0; padding: 20px; background: #f8fafc; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🌿 Jungle Scout: Discovery Lab</h1>
+    <div class="mission-badge"><span class="badge">Topic 1: The Magic of Photosynthesis</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Solar Powered Food</h2>
+        <p>Have you ever wondered why plants don't have to go grocery shopping? It's because they are <strong>The World's Best Chefs!</strong> </p>
+        <p>Plants use a magic process called <strong>Photosynthesis</strong>. 
+           <ul>
+               <li><strong>Photo</strong> means "Light."</li>
+               <li><strong>Synthesis</strong> means "Putting together."</li>
+           </ul>
+        </p>
+        <div class="power-up">🚀 METAPHOR: A plant leaf is like a tiny Solar Panel that cooks lunch using only Sunlight, Water, and Air!</div>
+    </div>
+
+    <!-- PHASE 2: VISUAL DISCOVERY -->
+    <div class="section visual-aid">
+        <h2 style="color: var(--primary);">🛠️ The Energy Factory</h2>
+        <svg width="400" height="250" viewBox="0 0 400 250">
+            <!-- Sun -->
+            <circle cx="50" cy="50" r="30" fill="var(--sunlight)" />
+            <path d="M 50 10 L 50 20 M 50 80 L 50 90 M 10 50 L 20 50 M 80 50 L 90 50" stroke="var(--sunlight)" stroke-width="3"/>
+            
+            <!-- Plant -->
+            <rect x="190" y="150" width="20" height="100" fill="#92400e" /> <!-- Stem -->
+            <path d="M 200 150 Q 150 100 200 50 Q 250 100 200 150" fill="var(--primary)" /> <!-- Leaf -->
+            
+            <!-- Arrows -->
+            <path d="M 80 80 L 160 120" stroke="var(--sunlight)" stroke-width="4" marker-end="url(#arrowhead)" />
+            <text x="100" y="100" fill="var(--theory-accent)" font-weight="bold">Sunlight</text>
+            
+            <path d="M 100 220 L 180 200" stroke="var(--water)" stroke-width="4" />
+            <text x="110" y="240" fill="var(--water)" font-weight="bold">Water (from Roots)</text>
+
+            <path d="M 250 100 L 320 80" stroke="#64748b" stroke-width="4" />
+            <text x="300" y="70" fill="#64748b" font-weight="bold">Oxygen Out</text>
+        </svg>
+        <p><em>Discovery: Plants don't just eat; they actually "exhale" the very air we need to breathe!</em></p>
+    </div>
+
+    <!-- SUB-TOPIC 1: THE LEAF FACTORY -->
+    <div class="section">
+        <div class="sub-topic-header">1. Inside the Green Kitchen (Leaves)</div>
+        <p><strong>Theory:</strong> Leaves are green because they are filled with <strong>Chlorophyll</strong>. Think of Chlorophyll as the "Chef's Hat"—without it, the plant can't start cooking!</p>
+        
+        <h3>📖 5 Observations: Science in the Wild</h3>
+        <div class="observation-card">1. <strong>Window Leaning:</strong> Houseplants lean toward the window to catch more "Light Ingredients."</div>
+        <div class="observation-card">2. <strong>Fall Colors:</strong> In autumn, trees hide their green Chlorophyll, revealing red and orange colors underneath.</div>
+        <div class="observation-card">3. <strong>Shady Leaves:</strong> Plants in the shade often have <u>bigger</u> leaves to catch every tiny bit of light.</div>
+        <div class="observation-card">4. <strong>Grass vs. Carpet:</strong> Grass stays alive because it "eats" sun; a carpet stays the same because it's not alive.</div>
+        <div class="observation-card">5. <strong>The Deep Forest:</strong> Tall trees grow high to "steal" the sunlight from the smaller plants below.</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Junior Scientist</h3>
+        <div class="inquiry-card">1. Why are most leaves flat and wide? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">2. If you put a plant in a dark closet for a week, what would happen? <input type="text" style="width:80%"></div>
+        <div class="inquiry-card">3. What is the name of the green "chef" inside the leaf? <input type="text"></div>
+        <div class="inquiry-card">4. True or False: Plants get their "food" from the soil. <input type="text"></div>
+        <div class="inquiry-card">5. Challenge: Draw a leaf and label where the sunlight hits! (Check when done) <input type="checkbox"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: THE AIR CYCLE -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: var(--water);">2. The Great Gas Swap</div>
+        <p><strong>Theory:</strong> Plants breathe through tiny holes called <strong>Stomata</strong>. They breathe in <u>Carbon Dioxide</u> (which we breathe out) and breathe out <u>Oxygen</u> (which we need!). We are the perfect partners!</p>
+        
+        <h3>📖 5 Observations: The Breathing Planet</h3>
+        <div class="observation-card">1. <strong>Park Freshness:</strong> The air in a forest often feels "fresher" because of all the extra Oxygen.</div>
+        <div class="observation-card">2. <strong>Bubbles on Pond Scum:</strong> Sometimes you see bubbles on underwater plants—that's Oxygen being made!</div>
+        <div class="observation-card">3. <strong>Stomata:</strong> If you use a microscope, the bottom of a leaf looks like it has thousands of tiny mouths.</div>
+        <div class="observation-card">4. <strong>Greenhouses:</strong> Farmers sometimes add extra Carbon Dioxide to help plants grow faster.</div>
+        <div class="observation-card">5. <strong>NASA Space Station:</strong> Astronauts use plants to help clean the air and make Oxygen in space!</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Atmosphere Expert</h3>
+        <div class="inquiry-card">1. What do humans breathe OUT that plants breathe IN? <input type="text"></div>
+        <div class="inquiry-card">2. What do plants breathe OUT that humans breathe IN? <input type="text"></div>
+        <div class="inquiry-card">3. Where are the "tiny mouths" (Stomata) usually hidden? <input type="text"></div>
+        <div class="inquiry-card">4. Could humans survive on Earth if there were ZERO plants? Why? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: Why is it a good idea to have plants in your bedroom? <input type="text" style="width:80%"></div>
+    </div>
+
+    <!-- PHASE 4: THE BACKYARD MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fdf2f8;">
+        <h2 style="color: var(--primary); text-align: center;">🎒 Mission: The Breathing Leaf Experiment</h2>
+        <p>You can actually <u>see</u> a plant breathing! Follow these steps for your mission:</p>
+        <ol>
+            <li><strong>The Setup:</strong> Fill a clear bowl with lukewarm water.</li>
+            <li><strong>The Harvest:</strong> Pick a fresh green leaf from a healthy plant.</li>
+            <li><strong>The Wait:</strong> Place the leaf in the water and put a small rock on top to keep it underwater. Wait for 2-3 hours in a sunny spot.</li>
+            <li><strong>The Discovery:</strong> Look closely. Do you see tiny bubbles forming on the leaf?</li>
+        </ol>
+        <div class="power-up">🧪 LAB REPORT: Write down what those bubbles are and why they appeared in the sun.</div>
+        <textarea style="width: 100%; height: 150px; border: 2px solid var(--primary); border-radius: 15px; padding: 15px;" placeholder="My Scientific Observations..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer;" onclick="alert('Lab Report Filed! You are a certified Jungle Scout Scientist!')">SUBMIT LAB REPORT 🧪</button>
+    </div>
+</div>
+
+</body>
+</html>

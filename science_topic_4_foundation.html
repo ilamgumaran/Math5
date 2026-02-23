@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Discovery Lab: The Great Nature Web</title>
+    <style>
+        :root {
+            --primary: #15803d; /* Forest Green */
+            --producer: #10b981; /* Grass Green */
+            --consumer: #f97316; /* Orange */
+            --decomposer: #92400e; /* Brown */
+            --theory: #fffbeb;
+            --theory-accent: #166534;
+            --bg: #f0fdf4;
+            --lab-card: #ffffff;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: var(--lab-card); }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .observation-card { background: #f0fdf4; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .inquiry-card { background: #eff6ff; border-left: 5px solid #3b82f6; padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .power-up { background: #fef3c7; border: 1px solid #f59e0b; padding: 10px; border-radius: 10px; font-weight: bold; margin: 10px 0; color: #92400e; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #166534; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        .visual-aid { text-align: center; margin: 20px 0; padding: 20px; background: #f8fafc; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🦁 Jungle Scout: Discovery Lab</h1>
+    <div class="mission-badge"><span class="badge">Topic 4: Ecosystems & Food Webs</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Energy flow</h2>
+        <p>In the jungle, every living thing has a "Job" to do. Some make energy, some eat energy, and some clean up the mess at the end. </p>
+        <p>This flow of energy is called an <strong>Ecosystem</strong>.
+           <ul>
+               <li><strong>Producers (Plants):</strong> They "produce" energy from the sun.</li>
+               <li><strong>Consumers (Animals):</strong> They "consume" plants or other animals for energy.</li>
+               <li><strong>Decomposers (Mushrooms/Bugs):</strong> They "break down" dead stuff to return energy to the soil.</li>
+           </ul>
+        </p>
+        <div class="power-up">🚀 METAPHOR: Think of an Ecosystem like a giant restaurant. The Plants are the Chefs cooking food from sunlight, the Animals are the Customers, and the Decomposers are the Cleanup Crew!</div>
+    </div>
+
+    <!-- PHASE 2: VISUAL DISCOVERY -->
+    <div class="section visual-aid">
+        <h2 style="color: var(--primary);">🛠️ The Energy Pyramid</h2>
+        <svg width="400" height="250" viewBox="0 0 400 250">
+            <!-- Triangle -->
+            <path d="M 200 20 L 380 230 L 20 230 Z" fill="none" stroke="var(--primary)" stroke-width="4" />
+            
+            <!-- Lines -->
+            <line x1="100" y1="140" x2="300" y2="140" stroke="var(--primary)" />
+            <line x1="50" y1="200" x2="350" y2="200" stroke="var(--primary)" />
+            
+            <!-- Labels -->
+            <text x="200" y="220" text-anchor="middle" font-weight="bold" fill="var(--producer)">PRODUCERS (Plants)</text>
+            <text x="200" y="180" text-anchor="middle" font-weight="bold" fill="var(--consumer)">PRIMARY CONSUMERS (Eaters)</text>
+            <text x="200" y="100" text-anchor="middle" font-weight="bold" fill="var(--consumer)" style="font-size: 12px;">TERTIARY CONSUMERS (Apex)</text>
+
+            <!-- Arrow -->
+            <path d="M 380 230 L 380 50" stroke="var(--consumer)" stroke-width="4" marker-end="url(#arrow)" />
+            <text x="390" y="140" transform="rotate(-90, 390, 140)" font-size="10" fill="var(--consumer)">ENERGY FLOWS UP</text>
+        </svg>
+        <p><em>Discovery: There are ALWAYS more plants than there are lions! If the bottom of the pyramid gets small, the whole thing falls down.</em></p>
+    </div>
+
+    <!-- SUB-TOPIC 1: PRODUCERS, CONSUMERS & DECOMPOSERS -->
+    <div class="section">
+        <div class="sub-topic-header">1. The Nature Jobs (Roles)</div>
+        <p><strong>Theory:</strong> Every creature in an ecosystem is either a Producer, a Consumer, or a Decomposer. This is how energy stays in balance.</p>
+        
+        <h3>📖 5 Observations: Roles in the Wild</h3>
+        <div class="observation-card">1. <strong>Grass & Flowers:</strong> They are Producers. They don't eat anything—they make their own food!</div>
+        <div class="observation-card">2. <strong>Rabbits & Deer:</strong> They are Primary Consumers (Herbivores). They only eat the Producers.</div>
+        <div class="observation-card">3. <strong>Foxes & Wolves:</strong> They are Secondary Consumers (Carnivores). They eat the Primary Consumers.</div>
+        <div class="observation-card">4. <strong>Fungi & Earthworms:</strong> They are Decomposers. They turn dead leaves and logs into healthy soil.</div>
+        <div class="observation-card">5. <strong>Humans:</strong> We are Omnivores (we eat both plants and animals). We are Consumers!</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Ecosystem Specialist</h3>
+        <div class="inquiry-card">1. If you see a mushroom growing on a log, what is its job? <input type="text"></div>
+        <div class="inquiry-card">2. Where do Producers get their energy? <input type="text"></div>
+        <div class="inquiry-card">3. Which group is the biggest in any healthy ecosystem? (Plants or Predators?) <input type="text"></div>
+        <div class="inquiry-card">4. What would happen if all the decomposers disappeared from the forest? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: List 3 things you ate today and label them as "Plant" or "Animal." <input type="text" style="width:80%"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: THE FOOD WEB -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: var(--consumer);">2. The Connected Web</div>
+        <p><strong>Theory:</strong> A "Food Chain" is a straight line (Grass -> Rabbit -> Fox). But in real life, a rabbit eats many kinds of plants, and a fox eats many kinds of animals. This creates a <strong>Food Web</strong>.</p>
+        
+        <h3>📖 5 Observations: Everything is Connected</h3>
+        <div class="observation-card">1. <strong>Spider Webs:</strong> Spiders eat flies, but birds eat spiders. This connects the insect world to the bird world!</div>
+        <div class="observation-card">2. <strong>Bees & Flowers:</strong> Bees need flowers for food, but flowers need bees to grow more seeds. It's a partnership!</div>
+        <div class="observation-card">3. <strong>Owls & Mice:</strong> One owl can eat thousands of mice in a year, keeping the mouse population in balance.</div>
+        <div class="observation-card">4. <strong>Frog Life:</strong> A frog eats a dragonfly, but a snake eats the frog. This is a chain inside the web.</div>
+        <div class="observation-card">5. <strong>The Ocean:</strong> Tiny plankton (Producers) are eaten by small fish, which are eaten by big sharks.</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Web Designer</h3>
+        <div class="inquiry-card">1. What is the difference between a Food Chain and a Food Web? <input type="text" style="width:80%"></div>
+        <div class="inquiry-card">2. If all the grass in a field died, which animals would be in trouble first? <input type="text"></div>
+        <div class="inquiry-card">3. True or False: One animal can belong to more than one food chain. <input type="text"></div>
+        <div class="inquiry-card">4. Why is a Food Web stronger and safer for nature than a single Food Chain? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: Draw a simple food web for your backyard. (Check when done) <input type="checkbox"></div>
+    </div>
+
+    <!-- PHASE 4: THE BACKYARD MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fdf2f8;">
+        <h2 style="color: var(--primary); text-align: center;">🎒 Mission: The Backyard Web Scout</h2>
+        <p>You are going to find a real-life Food Web in your own yard or a nearby park!</p>
+        <ol>
+            <li><strong>Find a Producer:</strong> Look for a plant, a bush, or a tree.</li>
+            <li><strong>Find a Consumer:</strong> Look for an insect (like an ant or bee) or a bird that is interacting with that plant.</li>
+            <li><strong>Find a Decomposer:</strong> Look under a rock or a dead leaf for an earthworm, pill bug, or mushroom.</li>
+            <li><strong>Connect Them:</strong> Think about what else might eat the consumer you found. (e.g., Does a bird eat the ant?)</li>
+        </ol>
+        <div class="power-up">🦁 SCOUT REPORT: Draw the connections you found and describe how energy moves through your backyard!</div>
+        <textarea style="width: 100%; height: 150px; border: 2px solid var(--primary); border-radius: 15px; padding: 15px;" placeholder="My Scientific Observations..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer; box-shadow: 0 5px 0 #14532d;" onclick="alert('Scout Report Filed! You are a master of the Great Nature Web!')">SUBMIT SCOUT REPORT 🦁</button>
+    </div>
+</div>
+
+</body>
+</html>

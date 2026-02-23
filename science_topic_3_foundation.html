@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Discovery Lab: Cosmic Voyager</title>
+    <style>
+        :root {
+            --primary: #1e1b4b; /* Deep Space Blue */
+            --sun: #fbbf24; /* Sun Yellow */
+            --earth: #10b981; /* Earth Green */
+            --moon: #94a3b8; /* Moon Grey */
+            --theory: #fffbeb;
+            --theory-accent: #b45309;
+            --bg: #0f172a; /* Space Black */
+            --lab-card: #ffffff;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: var(--lab-card); }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .observation-card { background: #f8fafc; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .inquiry-card { background: #eff6ff; border-left: 5px solid #3b82f6; padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .power-up { background: #fef3c7; border: 1px solid #f59e0b; padding: 10px; border-radius: 10px; font-weight: bold; margin: 10px 0; color: #92400e; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #fbbf24; color: #1e1b4b; padding: 5px 20px; border-radius: 50px; display: inline-block; font-weight: bold; }
+
+        .visual-aid { text-align: center; margin: 20px 0; padding: 20px; background: #0f172a; border-radius: 20px; color: white; }
+        
+        .planet { fill: white; stroke: white; }
+        .orbit { fill: none; stroke: #334155; stroke-dasharray: 4; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Cosmic Voyager: Discovery Lab</h1>
+    <div class="mission-badge"><span class="badge">Topic 3: A Tour of Our Solar Neighborhood</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: The Cosmic Dance</h2>
+        <p>Imagine a giant playground where everyone is spinning in circles. In the very center is the <strong>Sun</strong>, a massive, glowing ball of energy that acts like the playground's anchor. </p>
+        <p>Gravity is the invisible "string" that keeps all the planets from flying away into the dark.
+           <ul>
+               <li><strong>Orbit:</strong> The path a planet takes around the Sun.</li>
+               <li><strong>Gravity:</strong> The force that pulls everything toward the biggest object.</li>
+           </ul>
+        </p>
+        <div class="power-up">🪐 METAPHOR: The Solar System is like a giant cosmic dance floor. The Sun is the DJ at the center, and the planets are the dancers spinning around it at different speeds!</div>
+    </div>
+
+    <!-- PHASE 2: VISUAL DISCOVERY -->
+    <div class="section visual-aid">
+        <h2 style="color: var(--sun);">🛠️ The Great Planet Parade</h2>
+        <svg width="600" height="200" viewBox="0 0 600 200">
+            <!-- Sun -->
+            <circle cx="0" cy="100" r="60" fill="var(--sun)" />
+            
+            <!-- Orbits and Planets -->
+            <circle cx="0" cy="100" r="100" class="orbit" />
+            <circle cx="100" cy="100" r="4" fill="#94a3b8" /> <!-- Mercury -->
+            
+            <circle cx="0" cy="100" r="140" class="orbit" />
+            <circle cx="140" cy="100" r="7" fill="#f59e0b" /> <!-- Venus -->
+            
+            <circle cx="0" cy="100" r="190" class="orbit" />
+            <circle cx="190" cy="100" r="8" fill="#3b82f6" /> <!-- Earth -->
+            
+            <circle cx="0" cy="100" r="240" class="orbit" />
+            <circle cx="240" cy="100" r="6" fill="#ef4444" /> <!-- Mars -->
+            
+            <circle cx="0" cy="100" r="320" class="orbit" />
+            <circle cx="320" cy="100" r="20" fill="#d4a373" /> <!-- Jupiter -->
+            
+            <circle cx="0" cy="100" r="420" class="orbit" />
+            <circle cx="420" cy="100" r="17" fill="#eab308" /> <!-- Saturn -->
+            <ellipse cx="420" cy="100" rx="25" ry="8" fill="none" stroke="#eab308" stroke-width="1" />
+
+            <text x="100" y="120" fill="white" font-size="10">Merc</text>
+            <text x="140" y="120" fill="white" font-size="10">Ven</text>
+            <text x="190" y="120" fill="white" font-size="10">Earth</text>
+            <text x="240" y="120" fill="white" font-size="10">Mars</text>
+            <text x="320" y="135" fill="white" font-size="10">Jupiter</text>
+            <text x="420" y="135" fill="white" font-size="10">Saturn</text>
+        </svg>
+        <p><em>Discovery: The further a planet is from the Sun, the longer its "year" takes because it has a bigger circle to dance!</em></p>
+    </div>
+
+    <!-- SUB-TOPIC 1: INNER VS OUTER PLANETS -->
+    <div class="section">
+        <div class="sub-topic-header">1. Rocky Worlds & Gas Giants</div>
+        <p><strong>Theory:</strong> Our Solar System is divided into two teams. The <strong>Inner Planets</strong> are small and rocky (like a stone), and the <strong>Outer Planets</strong> are huge and made of gas (like a giant cloud).</p>
+        
+        <h3>📖 5 Observations: Cosmic Clues</h3>
+        <div class="observation-card">1. <strong>Mercury's Heat:</strong> It's so close to the Sun that it could melt lead, yet it has no air to hold the heat at night!</div>
+        <div class="observation-card">2. <strong>Jupiter's Storm:</strong> The "Great Red Spot" is a storm bigger than Earth that has been spinning for hundreds of years.</div>
+        <div class="observation-card">3. <strong>Saturn's Rings:</strong> They aren't solid; they are made of billions of tiny pieces of ice and rock!</div>
+        <div class="observation-card">4. <strong>Mars' Red Dust:</strong> Mars looks red because its surface is covered in rusty iron dust.</div>
+        <div class="observation-card">5. <strong>The Asteroid Belt:</strong> There is a "fence" of space rocks sitting right between the Rocky planets and the Gas giants.</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Astro-Explorer</h3>
+        <div class="inquiry-card">1. Name the four "Rocky" Inner Planets: <input type="text" style="width:80%"></div>
+        <div class="inquiry-card">2. Which planet is famous for its beautiful, visible rings? <input type="text"></div>
+        <div class="inquiry-card">3. Which planet is called the "Red Planet"? <input type="text"></div>
+        <div class="inquiry-card">4. Why do you think the Gas Giants are so much bigger than the Rocky planets? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: If you could visit any planet, which one would you choose and why? <input type="text" style="width:80%"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: THE MOON'S PHASES -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: #64748b;">2. The Moon's Changing Face</div>
+        <p><strong>Theory:</strong> The Moon doesn't actually change shape—it's always a big round rock! We just see different parts of it lit up by the Sun as it orbits around the Earth. We call these <strong>Phases</strong>.</p>
+        
+        <h3>📖 5 Observations: Moonlight Mysteries</h3>
+        <div class="observation-card">1. <strong>Full Moon:</strong> When the Earth is between the Sun and Moon, the whole side facing us is lit up.</div>
+        <div class="observation-card">2. <strong>New Moon:</strong> When the Moon is between the Sun and Earth, the lit side faces <u>away</u> from us, so it looks dark.</div>
+        <div class="observation-card">3. <strong>Crescent Moon:</strong> A tiny sliver of light that looks like a fingernail or a banana.</div>
+        <div class="observation-card">4. <strong>The "Mirror" Rock:</strong> The Moon doesn't make its own light; it just reflects the Sun like a giant space mirror.</div>
+        <div class="observation-card">5. <strong>Tides:</strong> The Moon's gravity is strong enough to actually pull on Earth's oceans, causing the water to go up and down!</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Moon Watcher</h3>
+        <div class="inquiry-card">1. Does the Moon make its own light? <input type="text"></div>
+        <div class="inquiry-card">2. When the Moon looks like a full bright circle, what phase is it? <input type="text"></div>
+        <div class="inquiry-card">3. How many days does it take for the Moon to go through all its phases? (Hint: About a month!) <input type="text"></div>
+        <div class="inquiry-card">4. Why does the Moon appear to change shape every night? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: Draw what a "Crescent Moon" looks like. (Check when done) <input type="checkbox"></div>
+    </div>
+
+    <!-- PHASE 4: THE BACKYARD MISSION -->
+    <div class="section" style="border: 5px solid var(--sun); background: #fffcf2;">
+        <h2 style="color: var(--theory-accent); text-align: center;">🎒 Mission: The Pocket Solar System</h2>
+        <p>Distances in space are HUGE! Let's build a scale model to see how far apart the planets really are.</p>
+        <ol>
+            <li><strong>The Sun:</strong> Place a large ball (like a basketball) on one side of your yard. This is the Sun.</li>
+            <li><strong>The Inner Planets:</strong> Take 10 small steps away. This is where Mercury, Venus, Earth, and Mars all fit! They are very close to the Sun.</li>
+            <li><strong>Jupiter:</strong> Take another 15 giant steps. Now you are at Jupiter!</li>
+            <li><strong>Saturn:</strong> Take another 20 giant steps. See how much further it's getting?</li>
+            <li><strong>Neptune:</strong> You would have to walk all the way down the street to reach the edge of the Solar System!</li>
+        </ol>
+        <div class="power-up">🪐 VOYAGER LOG: Write down what surprised you most about the distances between the planets.</div>
+        <textarea style="width: 100%; height: 150px; border: 2px solid var(--primary); border-radius: 15px; padding: 15px;" placeholder="My Space Observations..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer; box-shadow: 0 5px 0 #000;" onclick="alert('Mission Log Uploaded! You are a certified Cosmic Voyager!')">UPLOAD MISSION LOG 🚀</button>
+    </div>
+</div>
+
+</body>
+</html>

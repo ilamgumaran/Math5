@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Geometry: The Solid Foundation Guide</title>
+    <style>
+        :root {
+            --primary: #059669; /* Emerald/Map Green */
+            --theory: #fffbeb;
+            --theory-accent: #f59e0b;
+            --math-bg: #1e293b;
+            --math-text: #10b981;
+            --bg: #f0fdf4;
+            --success: #10b981;
+            --angle-color: #ef4444;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: #fff; }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .example-card { background: #f0fdf4; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .problem-card { background: #eff6ff; border-left: 5px solid #3b82f6; padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .input-box { border: none; border-bottom: 2px solid var(--primary); width: 80px; text-align: center; font-size: 1em; background: transparent; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #1e293b; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        /* COORDINATE GRID */
+        .coordinate-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 40px);
+            grid-template-rows: repeat(6, 40px);
+            border: 2px solid #334155;
+            width: 240px;
+            margin: 20px auto;
+            position: relative;
+            background: white;
+        }
+        .grid-cell { border: 0.5px solid #cbd5e1; display: flex; align-items: center; justify-content: center; font-size: 0.8em; color: #94a3b8; }
+        .axis-x { position: absolute; bottom: -25px; width: 100%; text-align: center; font-weight: bold; }
+        .axis-y { position: absolute; left: -30px; height: 100%; display: flex; align-items: center; font-weight: bold; transform: rotate(-90deg); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🗺️ The Map Maker</h1>
+    <div class="mission-badge"><span class="badge">Level: Geometry & Spatial Foundation</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Shapes & Locations</h2>
+        <p>Geometry is the math of <strong>Space</strong>. It tells us how shapes fit together and how to find our way on a map! </p>
+        <p>There are two secrets to being a master Map Maker:
+           <ul>
+               <li><strong>Angles (The Turns):</strong> How much do you need to turn to face the treasure?</li>
+               <li><strong>Coordinates (The Address):</strong> Where exactly on the map is the hidden cave?</li>
+           </ul>
+        </p>
+        <div style="text-align: center; background: white; padding: 20px; border-radius: 20px; border: 1px solid #e2e8f0; margin-top: 20px;">
+            <strong>The Discovery:</strong> 
+            Every shape in the world is just a collection of <u>Points</u> connected by <u>Lines</u> that meet at <u>Angles</u>!
+        </div>
+    </div>
+
+    <!-- SUB-TOPIC 1: ANGLES & LINES -->
+    <div class="section">
+        <div class="sub-topic-header">1. The Secret of the Turn (Angles)</div>
+        <p><strong>Theory:</strong> An angle is the space between two lines that meet. We measure them in "degrees." Think of a clock: a "Right Angle" is exactly 3 o'clock (90°)!</p>
+        
+        <div style="text-align:center; margin: 20px 0;">
+            <svg width="200" height="100">
+                <!-- Right Angle -->
+                <line x1="20" y1="80" x2="100" y2="80" stroke="black" stroke-width="3"/>
+                <line x1="20" y1="80" x2="20" y2="10" stroke="black" stroke-width="3"/>
+                <rect x="20" y="70" width="10" height="10" fill="none" stroke="red"/>
+                <text x="35" y="65" fill="red" font-weight="bold">90° (Right)</text>
+            </svg>
+        </div>
+
+        <h3>📖 5 Examples: Angles in the Wild</h3>
+        <div class="example-card">1. <strong>Right Angle (90°):</strong> The corner of your book or a door frame. Perfect "L" shape.</div>
+        <div class="example-card">2. <strong>Acute Angle (< 90°):</strong> A slice of pizza or the tip of a pencil. "A-cute" little angle!</div>
+        <div class="example-card">3. <strong>Obtuse Angle (> 90°):</strong> An open laptop or a wide-open fan. Big and wide!</div>
+        <div class="example-card">4. <strong>Straight Angle (180°):</strong> A flat road. It's just a straight line.</div>
+        <div class="example-card">5. <strong>Parallel Lines:</strong> Train tracks! They run side-by-side but NEVER touch.</div>
+
+        <h3>✏️ 5 Problems: Angle Detective</h3>
+        <div class="problem-card">1. Is a 45° angle Acute, Obtuse, or Right? <input type="text" class="input-box"></div>
+        <div class="problem-card">2. What do we call lines that cross at a 90° angle? (Hint: P_ _p_ndic_lar) <input type="text" class="input-box"></div>
+        <div class="problem-card">3. How many degrees are in a square's corner? <input type="text" class="input-box">°</div>
+        <div class="problem-card">4. Is a 120° angle bigger or smaller than a Right angle? <input type="text" class="input-box"></div>
+        <div class="problem-card">5. Challenge: If you turn in a full circle, how many degrees did you turn? <input type="text" class="input-box">°</div>
+    </div>
+
+    <!-- NEW SUB-TOPIC: COMPARING ANGLES -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: var(--angle-color);">1.5 Comparing the Turn (Greater or Smaller)</div>
+        <p><strong>Theory:</strong> When we compare angles, we are looking at which turn is <strong>wider</strong> (greater) or <strong>tighter</strong> (smaller). A wide-open gate has a <u>greater</u> angle than a slightly open door.</p>
+        
+        <div style="text-align:center; margin: 20px 0;">
+            <svg width="300" height="100">
+                <!-- Acute vs Obtuse -->
+                <line x1="20" y1="80" x2="80" y2="80" stroke="#334155" stroke-width="2"/>
+                <line x1="20" y1="80" x2="60" y2="30" stroke="#334155" stroke-width="2"/>
+                <text x="30" y="95" font-size="12">Smaller (Acute)</text>
+
+                <text x="130" y="60" font-weight="bold" font-size="20">VS</text>
+
+                <line x1="180" y1="80" x2="260" y2="80" stroke="#334155" stroke-width="2"/>
+                <line x1="180" y1="80" x2="130" y2="20" stroke="#334155" stroke-width="2"/>
+                <text x="200" y="95" font-size="12">Greater (Obtuse)</text>
+            </svg>
+        </div>
+
+        <h3>📖 5 Examples: Which Angle Wins?</h3>
+        <div class="example-card">1. <strong>Acute vs. Right:</strong> A Right angle (90°) is always <u>greater</u> than an Acute angle.</div>
+        <div class="example-card">2. <strong>Right vs. Obtuse:</strong> An Obtuse angle is always <u>greater</u> than a Right angle.</div>
+        <div class="example-card">3. <strong>Acute vs. Obtuse:</strong> An Obtuse angle is much <u>greater</u> than an Acute angle.</div>
+        <div class="example-card">4. <strong>30° vs. 60°:</strong> A 60° turn is <u>greater</u> than a 30° turn.</div>
+        <div class="example-card">5. <strong>170° vs. 180°:</strong> A Straight angle (180°) is <u>greater</u> than a 170° angle.</div>
+
+        <h3>✏️ 5 Problems: Angle Comparisons (Use &lt; , &gt; , =)</h3>
+        <div class="problem-card">1. Acute Angle [ ] Right Angle <input type="text" class="input-box"></div>
+        <div class="problem-card">2. Obtuse Angle [ ] Acute Angle <input type="text" class="input-box"></div>
+        <div class="problem-card">3. 90° Angle [ ] Right Angle <input type="text" class="input-box"></div>
+        <div class="problem-card">4. 115° Angle [ ] 150° Angle <input type="text" class="input-box"></div>
+        <div class="problem-card">5. 15° Angle [ ] 5° Angle <input type="text" class="input-box"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: THE COORDINATE PLANE -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: #3b82f6;">2. The Secret Address (X and Y)</div>
+        <p><strong>Theory:</strong> To find a spot on a map, we use two numbers: <strong>(X, Y)</strong>. 
+           X tells you how far to go <strong>Over</strong> (Right). Y tells you how far to go <strong>Up</strong>. 
+           Remember: <em>"Over the hallway, then Up the stairs!"</em></p>
+        
+        <div class="coordinate-grid">
+            <script>
+                for(let i=0; i<36; i++) {
+                    document.write('<div class="grid-cell"></div>');
+                }
+            </script>
+            <div style="position: absolute; left: 85px; top: 85px; color: red; font-size: 2em;">★</div>
+            <div class="axis-x">X Axis (Across)</div>
+            <div class="axis-y">Y Axis (Up)</div>
+        </div>
+        <p style="text-align: center;"><strong>The Star is at (2, 2)</strong></p>
+
+        <h3>📖 5 Examples: Plotting Points</h3>
+        <div class="example-card">1. <strong>(0,0):</strong> The "Origin." This is where every map starts!</div>
+        <div class="example-card">2. <strong>(5, 0):</strong> Walk 5 steps right, stay on the floor.</div>
+        <div class="example-card">3. <strong>(0, 5):</strong> Don't walk right, just fly 5 steps up!</div>
+        <div class="example-card">4. <strong>(3, 4):</strong> 3 steps right, 4 steps up.</div>
+        <div class="example-card">5. <strong>(10, 10):</strong> Way out in the top-right corner of the map.</div>
+
+        <h3>✏️ 5 Problems: Treasure Hunt</h3>
+        <div class="problem-card">1. Point (2, 5). Which number is the X (Over)? <input type="text" class="input-box"></div>
+        <div class="problem-card">2. To reach (4, 1), how many steps do you go UP? <input type="text" class="input-box"></div>
+        <div class="problem-card">3. Start at (0,0). Go right 3, up 2. What is your address? (<input type="text" class="input-box" style="width: 30px;">, <input type="text" class="input-box" style="width: 30px;">)</div>
+        <div class="problem-card">4. Is (1, 5) the same location as (5, 1)? (Yes/No) <input type="text" class="input-box"></div>
+        <div class="problem-card">5. Challenge: If you move from (1,1) to (4,1), how many steps RIGHT did you take? <input type="text" class="input-box"></div>
+    </div>
+
+    <!-- PHASE 4: THE GRAND MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fffbeb;">
+        <h2 style="color: var(--primary); text-align: center;">🏴‍☠️ Mission: The Lost Island Treasure</h2>
+        <p>You are the lead Map Maker for a pirate crew. You must plot the path to the treasure!</p>
+        <ol>
+            <li><strong>The Secret Start:</strong> Begin at the Origin (0,0).</li>
+            <li><strong>The First Turn:</strong> Move to the "Old Oak Tree" at <strong>(4, 2)</strong>.</li>
+            <li><strong>The Final Path:</strong> From the tree, walk <strong>3 steps Right</strong> and <strong>5 steps Up</strong> to find the Gold.</li>
+        </ol>
+        <p><strong>Your Final Challenge:</strong>
+           1. What is the address (X, Y) of the Gold?
+           2. If you draw a line from (0,0) to (4,0) and then up to (4,2), what kind of <strong>Angle</strong> did you make at the tree?
+           3. Is the angle you made at the tree <strong>Greater</strong> or <strong>Smaller</strong> than a 45° angle?
+        </p>
+        <textarea style="width: 100%; height: 180px; font-family: 'Courier New', monospace; padding: 15px; border-radius: 15px; border: 2px solid var(--primary);" placeholder="Map Maker Notes:&#10;Step 1: Start at (0,0)&#10;Step 2: Gold Location = ...&#10;Angle Type = ...&#10;Comparison = ..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer;" onclick="alert('Treasure Located! The crew is rich thanks to your geometry skills!')">MAP COMPLETE 🚀</button>
+    </div>
+</div>
+
+</body>
+</html>

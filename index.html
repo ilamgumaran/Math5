@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5th Grade Study Adventure: Dashboard</title>
+    <style>
+        :root {
+            --math: #2563eb;
+            --science: #059669;
+            --language: #8b5cf6;
+            --bg: #f8fafc;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 40px 20px;
+            color: #1e293b;
+        }
+        .dashboard {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            border: 8px solid #e2e8f0;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 { font-size: 3.5em; color: #1e293b; margin: 0; }
+        .subtitle { font-size: 1.2em; color: #64748b; font-weight: bold; }
+
+        .subject-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* SUBJECT CARDS */
+        .subject-card {
+            border-radius: 30px;
+            padding: 25px;
+            border: 4px solid transparent;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: #fff;
+        }
+        .subject-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .math-card { border-color: var(--math); background: #eff6ff; }
+        .science-card { border-color: var(--science); background: #f0fdf4; }
+        .language-card { border-color: var(--language); background: #f5f3ff; }
+
+        .subject-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .lesson-list { list-style: none; padding: 0; }
+        .lesson-item {
+            margin-bottom: 15px;
+        }
+        .lesson-link {
+            display: block;
+            padding: 15px 20px;
+            background: white;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+            border: 2px solid transparent;
+        }
+        .math-link:hover { border-color: var(--math); color: var(--math); }
+        .science-link:hover { border-color: var(--science); color: var(--science); }
+        .language-link:hover { border-color: var(--language); color: var(--language); }
+
+        .icon { font-size: 1.5em; }
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+    <header>
+        <h1>🚀 Study Adventure</h1>
+        <p class="subtitle">5th Grade Mastery Portal</p>
+    </header>
+
+    <div class="subject-grid">
+        <!-- MATH COLUMN -->
+        <div class="subject-card math-card">
+            <h2 class="subject-title"><span class="icon">📐</span> Math Missions</h2>
+            <ul class="lesson-list">
+                <li class="lesson-item"><a href="math_topic_1_foundation.html" class="lesson-link math-link">Topic 1: Decimals Architect</a></li>
+                <li class="lesson-item"><a href="math_topic_2_foundation.html" class="lesson-link math-link">Topic 2: Volume Master Packer</a></li>
+                <li class="lesson-item"><a href="math_topic_3_foundation.html" class="lesson-link math-link">Topic 3: Fractions Master Chef</a></li>
+                <li class="lesson-item"><a href="math_topic_4_foundation.html" class="lesson-link math-link">Topic 4: Sale Hunter (Percents)</a></li>
+                <li class="lesson-item"><a href="math_topic_5_foundation.html" class="lesson-link math-link">Topic 5: Map Maker (Geometry)</a></li>
+            </ul>
+        </div>
+
+        <!-- SCIENCE COLUMN -->
+        <div class="subject-card science-card">
+            <h2 class="subject-title"><span class="icon">🌿</span> Discovery Labs</h2>
+            <ul class="lesson-list">
+                <li class="lesson-item"><a href="science_topic_1_foundation.html" class="lesson-link science-link">Topic 1: Secret Photosynthesis</a></li>
+                <li class="lesson-item"><a href="science_topic_2_foundation.html" class="lesson-link science-link">Topic 2: Magic of Matter</a></li>
+                <li class="lesson-item"><a href="science_topic_3_foundation.html" class="lesson-link science-link">Topic 3: Cosmic Voyager</a></li>
+                <li class="lesson-item"><a href="science_topic_4_foundation.html" class="lesson-link science-link">Topic 4: Great Nature Web</a></li>
+                <li class="lesson-item"><a href="science_topic_5_foundation.html" class="lesson-link science-link">Topic 5: Simple Machines Lab</a></li>
+            </ul>
+        </div>
+
+        <!-- LANGUAGE COLUMN -->
+        <div class="subject-card language-card">
+            <h2 class="subject-title"><span class="icon">✍️</span> Word Power</h2>
+            <ul class="lesson-list">
+                <li class="lesson-item"><a href="language_topic_1_foundation.html" class="lesson-link language-link">Topic 1: Painting with Adjectives</a></li>
+                <li class="lesson-item"><a href="language_topic_2_foundation.html" class="lesson-link language-link">Topic 2: Transition Tools</a></li>
+                <li class="lesson-item"><a href="language_topic_3_foundation.html" class="lesson-link language-link">Topic 3: Storyteller's POV</a></li>
+                <li class="lesson-item"><a href="language_topic_4_foundation.html" class="lesson-link language-link">Topic 4: Magic Mirror Metaphors</a></li>
+                <li class="lesson-item"><a href="language_topic_5_foundation.html" class="lesson-link language-link">Topic 5: Plot Arc Architect</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer style="text-align: center; margin-top: 50px; color: #94a3b8;">
+        <p>Keep exploring, keep learning! 🌟</p>
+    </footer>
+</div>
+
+</body>
+</html>

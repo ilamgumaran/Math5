@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Discovery Lab: Simple Machines</title>
+    <style>
+        :root {
+            --primary: #c026d3; /* Magenta/Engineer Purple */
+            --force: #ef4444; /* Red */
+            --effort: #3b82f6; /* Blue */
+            --theory: #fffbeb;
+            --theory-accent: #86198f;
+            --bg: #fdf4ff;
+            --lab-card: #ffffff;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: var(--lab-card); }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .observation-card { background: #fdf4ff; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .inquiry-card { background: #eff6ff; border-left: 5px solid var(--effort); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .power-up { background: #fef3c7; border: 1px solid #f59e0b; padding: 10px; border-radius: 10px; font-weight: bold; margin: 10px 0; color: #92400e; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #701a75; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        .visual-aid { text-align: center; margin: 20px 0; padding: 20px; background: #f8fafc; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🛠️ Mechanical Engineer: Discovery Lab</h1>
+    <div class="mission-badge"><span class="badge">Topic 5: Simple Machines</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Power Boosters</h2>
+        <p>Could you lift a whole car? Probably not! But with a <strong>Simple Machine</strong>, you could. </p>
+        <p>Simple machines don't give you <u>more</u> strength; they just change the way <strong>Force</strong> (your push or pull) is used.
+           <ul>
+               <li><strong>Effort:</strong> The work <u>YOU</u> do.</li>
+               <li><strong>Load:</strong> The heavy object you are moving.</li>
+               <li><strong>Mechanical Advantage:</strong> The "Magic Trade-Off" (Moving a longer distance to use less strength).</li>
+           </ul>
+        </p>
+        <div class="power-up">🚀 METAPHOR: Simple machines are like "Force Multipliers." They let you trade <u>distance</u> for <u>power</u>. It's the secret to working smarter, not harder!</div>
+    </div>
+
+    <!-- PHASE 2: VISUAL DISCOVERY -->
+    <div class="section visual-aid">
+        <h2 style="color: var(--primary);">🛠️ The Great Trade-Off (The Ramp)</h2>
+        <svg width="400" height="200" viewBox="0 0 400 200">
+            <!-- Ground -->
+            <line x1="20" y1="180" x2="380" y2="180" stroke="#64748b" stroke-width="4" />
+            
+            <!-- Ramp -->
+            <path d="M 50 180 L 350 180 L 350 80 Z" fill="#e2e8f0" stroke="var(--primary)" stroke-width="3" />
+            
+            <!-- Box on Ramp -->
+            <rect x="150" y="125" width="40" height="40" fill="var(--effort)" transform="rotate(-18.5, 170, 145)" />
+            
+            <!-- Arrows -->
+            <path d="M 50 170 L 150 140" stroke="var(--force)" stroke-width="4" marker-end="url(#arrow)" />
+            <text x="100" y="130" fill="var(--force)" font-weight="bold">LESS STRENGTH</text>
+
+            <path d="M 50 190 L 350 190" stroke="var(--effort)" stroke-width="2" />
+            <text x="200" y="205" fill="var(--effort)" font-size="12">MORE DISTANCE (Walking Further)</text>
+        </svg>
+        <p><em>Discovery: It's harder to lift a box straight up, but easier to push it up a long ramp. You just have to walk further!</em></p>
+    </div>
+
+    <!-- SUB-TOPIC 1: THE BIG SIX -->
+    <div class="section">
+        <div class="sub-topic-header">1. The Force Multipliers (Types)</div>
+        <p><strong>Theory:</strong> There are 6 classic simple machines. Each one is a tool that helps you win against Gravity or Friction.</p>
+        
+        <h3>📖 5 Observations: Machines in the Wild</h3>
+        <div class="observation-card">1. <strong>Levers (Seesaws):</strong> A long board and a "Fulcrum" (pivot point). Perfect for lifting heavy things!</div>
+        <div class="observation-card">2. <strong>Pulleys (Flagpoles):</strong> A rope and wheel that lets you pull <u>down</u> to lift something <u>up</u>.</div>
+        <div class="observation-card">3. <strong>Inclined Planes (Ramps):</strong> Like the ramp on a moving truck. Long and gradual!</div>
+        <div class="observation-card">4. <strong>Wheel & Axle (Door Knobs):</strong> A big wheel attached to a small rod. Makes turning easy.</div>
+        <div class="observation-card">5. <strong>Wedges (Axes):</strong> Two inclined planes back-to-back. Used to split things apart (like a knife).</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Junior Engineer</h3>
+        <div class="inquiry-card">1. Which simple machine is basically a "slope" that helps you lift things? <input type="text"></div>
+        <div class="inquiry-card">2. If you want to lift a heavy bucket up to a treehouse, which machine should you use? <input type="text"></div>
+        <div class="inquiry-card">3. What is the "pivot point" of a lever called? <input type="text"></div>
+        <div class="inquiry-card">4. Why is a screw actually just a "spiral ramp" (inclined plane)? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: Find a simple machine in your kitchen (like a bottle opener or knife) and name it! <input type="text" style="width:80%"></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: MECHANICAL ADVANTAGE -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: var(--effort);">2. The Magic Trade-Off</div>
+        <p><strong>Theory:</strong> <strong>Mechanical Advantage</strong> is the number that tells you how much a machine "boosts" your power. If a lever has an MA of 2, you only need half as much strength to lift the object!</p>
+        
+        <h3>📖 5 Observations: Working Smarter</h3>
+        <div class="observation-card">1. <strong>Long Levers:</strong> The longer the handle of a wrench, the easier it is to turn a stuck bolt.</div>
+        <div class="observation-card">2. <strong>Double Pulleys:</strong> Using two pulleys instead of one makes a load feel <u>half</u> as heavy!</div>
+        <div class="observation-card">3. <strong>Shallow Ramps:</strong> A long, flat ramp is easier to climb than a short, steep one.</div>
+        <div class="observation-card">4. <strong>Bike Gears:</strong> Low gears are small machines that make it easy to pedal uphill by pedaling <u>faster</u>.</div>
+        <div class="observation-card">5. <strong>Hammers:</strong> Using the "claw" end to pull a nail is a powerful lever that gives you massive advantage.</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Force Expert</h3>
+        <div class="inquiry-card">1. If you use a very long ramp, do you need MORE or LESS strength to push a box? <input type="text"></div>
+        <div class="inquiry-card">2. To lift a heavy rock with a lever, should you put the "pivot point" (Fulcrum) close to the rock or close to you? <input type="text"></div>
+        <div class="inquiry-card">3. What is the "trade-off" for using a simple machine? (What do you have to do MORE of?) <input type="text"></div>
+        <div class="inquiry-card">4. Why do wheelchair ramps have to be so long? Why not make them steep and short? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: If a machine has an advantage of 5, and you lift a 100lb rock, how much force (lbs) does it *feel* like you are using? <input type="text" style="width:50%"></div>
+    </div>
+
+    <!-- PHASE 4: THE HOME OFFICE MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fdf2f8;">
+        <h2 style="color: var(--primary); text-align: center;">🎒 Mission: The Ruler Lever Lab</h2>
+        <p>You are going to build a real-life lever to see Mechanical Advantage in action!</p>
+        <ol>
+            <li><strong>The Setup:</strong> Place a pencil on a flat table. Place a 12-inch ruler on top of the pencil (at the 6-inch mark).</li>
+            <li><strong>The Load:</strong> Place 3 heavy coins (or a small toy) on one end of the ruler.</li>
+            <li><strong>The Test:</strong> Press down on the other end. How hard is it to lift?</li>
+            <li><strong>The Advantage:</strong> Move the pencil (the Fulcrum) so it's under the 2-inch mark (close to the coins). Now press the 12-inch end. Is it easier or harder?</li>
+        </ol>
+        <div class="power-up">⚙️ ENGINEER REPORT: Describe how moving the "pivot point" changed how much strength (force) you needed.</div>
+        <textarea style="width: 100%; height: 150px; border: 2px solid var(--primary); border-radius: 15px; padding: 15px;" placeholder="My Scientific Observations..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer; box-shadow: 0 5px 0 #701a75;" onclick="alert('Lab Report Filed! You are a master Mechanical Engineer!')">SUBMIT LAB REPORT ⚙️</button>
+    </div>
+</div>
+
+</body>
+</html>

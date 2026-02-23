@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Discovery Lab: The Magic of Matter</title>
+    <style>
+        :root {
+            --primary: #7c3aed; /* Molecule Purple */
+            --solid: #1e293b; /* Dark Slate */
+            --liquid: #3b82f6; /* Blue */
+            --gas: #94a3b8; /* Light Grey */
+            --theory: #fffbeb;
+            --theory-accent: #b45309;
+            --bg: #f5f3ff;
+            --lab-card: #ffffff;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            border: 8px solid var(--primary);
+        }
+
+        /* SECTION STYLING */
+        .section { margin-bottom: 60px; padding: 30px; border-radius: 30px; border: 2px solid #e2e8f0; background: var(--lab-card); }
+        .theory-box { background: var(--theory); border: 4px dashed var(--theory-accent); }
+        .sub-topic-header { background: var(--primary); color: white; padding: 15px 30px; border-radius: 50px; display: inline-block; margin-bottom: 20px; font-size: 1.5em; }
+
+        .observation-card { background: #f5f3ff; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        .inquiry-card { background: #eff6ff; border-left: 5px solid var(--liquid); padding: 15px; margin: 10px 0; border-radius: 0 10px 10px 0; }
+        
+        .power-up { background: #fef3c7; border: 1px solid #f59e0b; padding: 10px; border-radius: 10px; font-weight: bold; margin: 10px 0; color: #92400e; }
+        
+        h1 { text-align: center; color: var(--primary); font-size: 3em; margin: 0; }
+        .mission-badge { text-align: center; margin-bottom: 40px; }
+        .badge { background: #1e293b; color: white; padding: 5px 20px; border-radius: 50px; display: inline-block; }
+
+        .visual-aid { text-align: center; margin: 20px 0; padding: 20px; background: #f8fafc; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🧪 Master Chemist: Discovery Lab</h1>
+    <div class="mission-badge"><span class="badge">Topic 2: Properties of Matter</span></div>
+
+    <!-- PHASE 1: THEORY (THE WHY) -->
+    <div class="section theory-box">
+        <h2 style="color: var(--theory-accent);">🧬 The Secret Science: Everything is Stuff!</h2>
+        <p>Take a look around you. Your desk, your juice, even the air you breathe—everything is made of <strong>Matter</strong>. </p>
+        <p>But matter isn't always the same. Sometimes it's hard, sometimes it flows, and sometimes it's invisible!
+           <ul>
+               <li><strong>Mass:</strong> How much "stuff" is inside an object.</li>
+               <li><strong>Volume:</strong> How much "space" that stuff takes up.</li>
+           </ul>
+        </p>
+        <div class="power-up">🚀 METAPHOR: Molecules are like tiny Lego bricks. If they are glued together tight, you have a Solid. If they are sliding around, you have a Liquid. If they are flying everywhere, you have a Gas!</div>
+    </div>
+
+    <!-- PHASE 2: VISUAL DISCOVERY -->
+    <div class="section visual-aid">
+        <h2 style="color: var(--primary);">🛠️ The Three Shape-Shifters</h2>
+        <svg width="450" height="150" viewBox="0 0 450 150">
+            <!-- Solid -->
+            <rect x="20" y="30" width="100" height="100" fill="none" stroke="var(--solid)" stroke-width="2" />
+            <circle cx="40" cy="50" r="5" fill="var(--solid)" /><circle cx="60" cy="50" r="5" fill="var(--solid)" /><circle cx="80" cy="50" r="5" fill="var(--solid)" /><circle cx="100" cy="50" r="5" fill="var(--solid)" />
+            <circle cx="40" cy="70" r="5" fill="var(--solid)" /><circle cx="60" cy="70" r="5" fill="var(--solid)" /><circle cx="80" cy="70" r="5" fill="var(--solid)" /><circle cx="100" cy="70" r="5" fill="var(--solid)" />
+            <text x="70" y="145" text-anchor="middle" font-weight="bold">SOLID (Tightly Packed)</text>
+
+            <!-- Liquid -->
+            <rect x="175" y="30" width="100" height="100" fill="none" stroke="var(--liquid)" stroke-width="2" />
+            <circle cx="190" cy="110" r="5" fill="var(--liquid)" /><circle cx="215" cy="100" r="5" fill="var(--liquid)" /><circle cx="240" cy="115" r="5" fill="var(--liquid)" /><circle cx="260" cy="105" r="5" fill="var(--liquid)" />
+            <text x="225" y="145" text-anchor="middle" font-weight="bold">LIQUID (Flowing)</text>
+
+            <!-- Gas -->
+            <rect x="330" y="30" width="100" height="100" fill="none" stroke="var(--gas)" stroke-width="2" />
+            <circle cx="340" cy="45" r="5" fill="var(--gas)" /><circle cx="410" cy="70" r="5" fill="var(--gas)" /><circle cx="370" cy="110" r="5" fill="var(--gas)" /><circle cx="420" cy="40" r="5" fill="var(--gas)" />
+            <text x="380" y="145" text-anchor="middle" font-weight="bold">GAS (Fast & Far)</text>
+        </svg>
+        <p><em>Discovery: Matter doesn't disappear; it just changes how its "Lego bricks" are arranged!</em></p>
+    </div>
+
+    <!-- SUB-TOPIC 1: STATES OF MATTER -->
+    <div class="section">
+        <div class="sub-topic-header">1. The Shape Shifters (States)</div>
+        <p><strong>Theory:</strong> Matter can change its state by adding or removing <strong>Heat Energy</strong>. Ice (Solid) melts into Water (Liquid), which boils into Steam (Gas).</p>
+        
+        <h3>📖 5 Observations: Matter in the Wild</h3>
+        <div class="observation-card">1. <strong>The Morning Dew:</strong> Invisible gas in the air turns back into liquid water drops on the grass.</div>
+        <div class="observation-card">2. <strong>Frozen Pipes:</strong> Water (Liquid) turns to Ice (Solid) and expands, which can sometimes break metal pipes!</div>
+        <div class="observation-card">3. <strong>Balloons:</strong> You can feel the Gas inside a balloon because it's pushing against the walls to get out.</div>
+        <div class="observation-card">4. <strong>Lava:</strong> Even rocks can become Liquid if they get hot enough inside a volcano!</div>
+        <div class="observation-card">5. <strong>Dry Ice:</strong> This special solid turns directly into a gas without melting into a liquid first!</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Junior Chemist</h3>
+        <div class="inquiry-card">1. Which state of matter takes the shape of its container but stays at the bottom? <input type="text"></div>
+        <div class="inquiry-card">2. What happens to the speed of molecules when you add HEAT? <input type="text"></div>
+        <div class="inquiry-card">3. Name one thing that is a SOLID at room temperature. <input type="text"></div>
+        <div class="inquiry-card">4. If you leave a glass of water in the sun, it eventually disappears. Where does it go? <input type="text" style="width:70%"></div>
+        <div class="inquiry-card">5. Challenge: Why can you walk through air (gas) but not through a wall (solid)? <textarea style="width:100%"></textarea></div>
+    </div>
+
+    <!-- SUB-TOPIC 2: PHYSICAL VS CHEMICAL CHANGES -->
+    <div class="section">
+        <div class="sub-topic-header" style="background: #f59e0b;">2. The Great Change Debate</div>
+        <p><strong>Theory:</strong> A <strong>Physical Change</strong> is like changing your clothes (you're still you!). A <strong>Chemical Change</strong> is like a caterpillar turning into a butterfly (it's something totally new!).</p>
+        
+        <h3>📖 5 Observations: Changing Matter</h3>
+        <div class="observation-card">1. <strong>Tearing Paper:</strong> Physical Change. It's still paper, just smaller pieces.</div>
+        <div class="observation-card">2. <strong>Burning Wood:</strong> Chemical Change. The wood turns into ash and smoke—you can't turn it back!</div>
+        <div class="observation-card">3. <strong>Rusty Bike:</strong> Chemical Change. The metal reacted with air and water to make a new brown stuff (Rust).</div>
+        <div class="observation-card">4. <strong>Melting Ice Cream:</strong> Physical Change. If you put it back in the freezer, it's still ice cream.</div>
+        <div class="observation-card">5. <strong>Baking a Cake:</strong> Chemical Change. The flour, eggs, and sugar react in the oven to make something new.</div>
+
+        <h3>✏️ 5 Inquiry Tasks: Change Detective</h3>
+        <div class="inquiry-card">1. Is slicing a banana a Physical or Chemical change? <input type="text"></div>
+        <div class="inquiry-card">2. If you see bubbles, smoke, or a color change, it's usually a _______ change. <input type="text"></div>
+        <div class="inquiry-card">3. Can you "undo" most Physical changes? <input type="text"></div>
+        <div class="inquiry-card">4. Why is rotting fruit a Chemical change? <textarea style="width:100%"></textarea></div>
+        <div class="inquiry-card">5. Challenge: If you mix salt and water, and the salt disappears, is that a Physical or Chemical change? (Hint: Can you get the salt back?) <input type="text" style="width:50%"></div>
+    </div>
+
+    <!-- PHASE 4: THE KITCHEN MISSION -->
+    <div class="section" style="border: 5px solid var(--primary); background: #fdf2f8;">
+        <h2 style="color: var(--primary); text-align: center;">🎒 Mission: The Oobleck Mystery</h2>
+        <p>Is it a solid or a liquid? You are going to create a "Non-Newtonian Fluid" to test the properties of matter!</p>
+        <ol>
+            <li><strong>The Setup:</strong> Mix 1 cup of cornstarch with 1/2 cup of water in a bowl.</li>
+            <li><strong>The Test:</strong> Stir it slowly. It feels like a liquid, right?</li>
+            <li><strong>The Attack:</strong> Now, try to punch the mixture quickly with your fist! What happens?</li>
+            <li><strong>The Squeeze:</strong> Pick some up and squeeze it hard in your hand. Then, open your hand and let it sit.</li>
+        </ol>
+        <div class="power-up">🧪 LAB REPORT: Describe how the Oobleck acted like a SOLID and how it acted like a LIQUID.</div>
+        <textarea style="width: 100%; height: 150px; border: 2px solid var(--primary); border-radius: 15px; padding: 15px;" placeholder="My Scientific Observations..."></textarea>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button style="background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-size: 1.5em; cursor: pointer;" onclick="alert('Lab Report Filed! You are a Master Chemist!')">SUBMIT LAB REPORT 🧪</button>
+    </div>
+</div>
+
+</body>
+</html>
